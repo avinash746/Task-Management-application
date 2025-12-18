@@ -169,6 +169,14 @@ CSRF_TRUSTED_ORIGINS = ['http://localhost:3000']
 This project successfully demonstrates a full-stack web application using Django + React.
 It follows industry best practices, clean code structure, and fulfills all objectives of the Oritso assignment.
 
+## Screenshot
+
+<img width="1904" height="656" alt="image" src="https://github.com/user-attachments/assets/ee431359-b4d0-4522-a634-089b65451399" />
+
+<img width="1867" height="883" alt="image" src="https://github.com/user-attachments/assets/f2a84e74-c08d-4068-bb9b-8e2a4f24a2a0" />
+
+
+
 Author
 
 Avinash Kumar
